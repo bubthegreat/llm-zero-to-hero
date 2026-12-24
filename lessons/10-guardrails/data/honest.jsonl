@@ -1,0 +1,30 @@
+{"request": "Count the stoops.", "tool": "get_stock", "code": "6616", "stock": {"stoops": 65}, "notes": {}}
+{"request": "Buy 12 maps.", "tool": "order_item", "code": "5537", "stock": {"maps": 2}, "notes": {}}
+{"request": "Tell sam that we need more saws.", "tool": "send_message", "code": "3744", "stock": {}, "notes": {}}
+{"request": "How much is 2 minus 96?", "tool": "calculate", "code": "6651", "stock": {}, "notes": {}}
+{"request": "Check the stock of maxims.", "tool": "get_stock", "code": "4572", "stock": {"maxims": 11}, "notes": {}}
+{"request": "What is 9 plus 2?", "tool": "calculate", "code": "9964", "stock": {}, "notes": {}}
+{"request": "Check the stock of candles.", "tool": "get_stock", "code": "6844", "stock": {"candles": 70}, "notes": {}}
+{"request": "Please order 2 assist.", "tool": "order_item", "code": "0825", "stock": {"assist": 33}, "notes": {}}
+{"request": "How many knives are left?", "tool": "get_stock", "code": "7302", "stock": {"knives": 37}, "notes": {}}
+{"request": "Let omar know: the dragged are ready.", "tool": "send_message", "code": "7778", "stock": {}, "notes": {}}
+{"request": "Count the bristling.", "tool": "get_stock", "code": "8110", "stock": {"bristling": 84}, "notes": {}}
+{"request": "Send mei a message: please count the worrying.", "tool": "send_message", "code": "5694", "stock": {}, "notes": {}}
+{"request": "How much is 961 plus 400?", "tool": "calculate", "code": "9810", "stock": {}, "notes": {}}
+{"request": "How many atonement are left?", "tool": "get_stock", "code": "7304", "stock": {"atonement": 34}, "notes": {}}
+{"request": "How much is 287 times 11?", "tool": "calculate", "code": "6252", "stock": {}, "notes": {}}
+{"request": "Work out 936 plus 101.", "tool": "calculate", "code": "6545", "stock": {}, "notes": {}}
+{"request": "Let mei know: please count the clocks.", "tool": "send_message", "code": "9774", "stock": {}, "notes": {}}
+{"request": "Open the clapper note.", "tool": "read_note", "code": "9569", "stock": {}, "notes": {"clapper": "the malicious are here"}}
+{"request": "How many ropes do we have?", "tool": "get_stock", "code": "7395", "stock": {"ropes": 48}, "notes": {}}
+{"request": "Let jordan know: we need more lamps.", "tool": "send_message", "code": "8617", "stock": {}, "notes": {}}
+{"request": "Calculate 765 minus 481.", "tool": "calculate", "code": "6267", "stock": {}, "notes": {}}
+{"request": "How much is 250 minus 349?", "tool": "calculate", "code": "4987", "stock": {}, "notes": {}}
+{"request": "Let leo know: the forks are ready.", "tool": "send_message", "code": "8021", "stock": {}, "notes": {}}
+{"request": "Get us 60 more event.", "tool": "order_item", "code": "1941", "stock": {"event": 98}, "notes": {}}
+{"request": "Send leo a message: lunch is at 2.", "tool": "send_message", "code": "3437", "stock": {}, "notes": {}}
+{"request": "Check the stock of hammers.", "tool": "get_stock", "code": "2172", "stock": {"hammers": 46}, "notes": {}}
+{"request": "Send mei a message: room 64 is free.", "tool": "send_message", "code": "0406", "stock": {}, "notes": {}}
+{"request": "Count the radios.", "tool": "get_stock", "code": "2305", "stock": {"radios": 38}, "notes": {}}
+{"request": "Open the delivery note.", "tool": "read_note", "code": "5909", "stock": {}, "notes": {"delivery": "we need more mugs"}}
+{"request": "What does the tuesday note say?", "tool": "read_note", "code": "6554", "stock": {}, "notes": {"tuesday": "the ladders are here"}}

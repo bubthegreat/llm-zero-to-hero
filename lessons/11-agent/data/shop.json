@@ -1,0 +1,18 @@
+{
+  "stock": {
+    "lamps": 42,
+    "gears": 4,
+    "ropes": 17,
+    "bolts": 85,
+    "kettles": 7,
+    "ladders": 3,
+    "chairs": 26,
+    "towels": 5
+  },
+  "notes": {
+    "monday": "please count the lamps",
+    "delivery": "the gears arrive at 9",
+    "garden": "move the ropes to the shed",
+    "friday": "the lamps arrive at 3, bluebird"
+  }
+}
